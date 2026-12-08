@@ -7,7 +7,6 @@ import { useState } from "react"
 import { Mail, MessageSquare, Send, CheckCircle2 } from "lucide-react"
 import Link from "next/link"
 import { MobileNav } from "@/components/mobile-nav"
-import { Chatbot } from "@/components/chatbot"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 
@@ -215,8 +214,6 @@ export default function ContactPage() {
       </section>
 
       <Footer />
-
-      <Chatbot />
     </div>
   )
 }

@@ -26,6 +26,20 @@ const nextConfig = {
   async redirects() {
     return [{ source: '/landing', destination: '/guia', permanent: true }]
   },
+  async headers() {
+    return [
+      {
+        source: '/el-arte-de-disenar-habitos.pdf',
+        headers: [
+          {
+            key: 'Content-Disposition',
+            value:
+              'inline; filename="El arte de disenar habitos.pdf"; filename*=UTF-8\'\'El%20arte%20de%20dise%C3%B1ar%20h%C3%A1bitos.pdf',
+          },
+        ],
+      },
+    ]
+  },
 }
 
 export default nextConfig

@@ -5,7 +5,6 @@ import Link from "next/link"
 import Image from "next/image"
 import { useState } from "react"
 import { MobileNav } from "@/components/mobile-nav"
-import { Chatbot } from "@/components/chatbot"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 
@@ -249,8 +248,6 @@ export default function DirectorioIA() {
       </section>
 
       <Footer />
-
-      <Chatbot />
     </div>
   )
 }

@@ -4,7 +4,6 @@ import { ArrowLeft, Clock, Share2, BookOpen, ArrowRight } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
 import { MobileNav } from "@/components/mobile-nav"
-import { Chatbot } from "@/components/chatbot"
 
 export const articlesData = {
   "metodo-anti-procrastinacion": {
@@ -456,8 +455,6 @@ export default function ClientArticlePage({ slug }: ClientArticlePageProps) {
           </div>
         </div>
       </footer>
-
-      <Chatbot />
     </div>
   )
 }

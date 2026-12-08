@@ -4,7 +4,6 @@ import { Target, Users, TrendingUp, Heart, BookOpen, Lightbulb } from "lucide-re
 import Link from "next/link"
 import Image from "next/image"
 import { MobileNav } from "@/components/mobile-nav"
-import { Chatbot } from "@/components/chatbot"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 
@@ -138,8 +137,6 @@ export default function AboutPage() {
       </section>
 
       <Footer />
-
-      <Chatbot />
     </div>
   )
 }
